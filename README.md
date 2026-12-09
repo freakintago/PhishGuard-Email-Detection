@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/phishguard-banner.svg" alt="Animated PhishGuard — Email Detection Lab banner" width="100%">
+  <img src="https://raw.githubusercontent.com/freakintago/PhishGuard-Email-Detection/main/assets/phishguard-banner.svg" alt="Animated PhishGuard — Email Detection Lab banner" width="100%">
 </p>
 
 # PhishGuard — Email Detection Lab
