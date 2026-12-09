@@ -1,39 +1,59 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
   <title id="title">PhishGuard — Email Detection Lab</title>
-  <desc id="desc">Animated cybersecurity banner for the PhishGuard educational email detection project.</desc>
+  <desc id="desc">Animated deep-navy cybersecurity banner with electric-blue circuitry and flowing violet waves.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#081426"><animate attributeName="stop-color" values="#081426;#14264b;#20183f;#081426" dur="12s" repeatCount="indefinite"/></stop>
-      <stop offset="1" stop-color="#1c1740"><animate attributeName="stop-color" values="#1c1740;#092e43;#18204b;#1c1740" dur="12s" repeatCount="indefinite"/></stop>
+      <stop offset="0" stop-color="#020817"><animate attributeName="stop-color" values="#020817;#07143a;#100b2b;#020817" dur="14s" repeatCount="indefinite"/></stop>
+      <stop offset=".55" stop-color="#07143a"/>
+      <stop offset="1" stop-color="#100b2b"><animate attributeName="stop-color" values="#100b2b;#071b45;#1b0b3b;#100b2b" dur="14s" repeatCount="indefinite"/></stop>
     </linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#58e0d2" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#58e0d2" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#58e0d2" stop-opacity="0"/>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#176bff" stop-opacity=".05"/>
+      <stop offset=".35" stop-color="#a22cff" stop-opacity=".78"/>
+      <stop offset=".68" stop-color="#3c56ff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#00baff" stop-opacity=".08"/>
     </linearGradient>
-    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3a4dff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#a45bff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#3a4dff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
-  <g fill="none" stroke="#6ce4d4" stroke-opacity=".17">
-    <path d="M0 235 180 55h130l110 110h180L760 30h180l160 160"/>
-    <path d="M0 265 205 60h95l120 120h190L765 45h160l170 145"/>
-    <circle cx="1040" cy="70" r="145"/><circle cx="1040" cy="70" r="112"/>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <g fill="none" stroke="#2765d8" stroke-opacity=".22" stroke-width="1">
+    <path d="M0 45H190l35 35h115l35-35h110M0 82h130l30 30h145l35-35h90M730 0v54l34 34h80l35-35h90l35 35h196"/>
+    <path d="M690 300v-62l45-45h80l35 35h85l40-40h225M830 0v42l28 28h70l32-32h130"/>
+    <path d="M960 0v52m28-28h62m-16 250v-40l34-34h132"/>
+    <circle cx="730" cy="88" r="3" fill="#557bff"/><circle cx="1015" cy="52" r="3" fill="#a45bff"/>
+    <circle cx="930" cy="228" r="3" fill="#557bff"/>
   </g>
-  <rect x="-500" y="0" width="280" height="300" fill="url(#shine)" transform="skewX(-22)">
-    <animate attributeName="x" values="-500;1450" dur="7s" repeatCount="indefinite"/>
+  <g fill="none" stroke="url(#wave)" filter="url(#softGlow)">
+    <path d="M-40 226 C130 160 190 285 365 220 S610 125 760 178 1015 250 1240 112" stroke-width="3">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite" values="M-40 226 C130 160 190 285 365 220 S610 125 760 178 1015 250 1240 112;M-40 205 C130 265 190 145 365 205 S610 270 760 190 1015 130 1240 165;M-40 226 C130 160 190 285 365 220 S610 125 760 178 1015 250 1240 112"/>
+    </path>
+    <path d="M-40 245 C140 180 205 300 380 235 S620 145 780 198 1040 265 1240 135" stroke-width="1.5"/>
+    <path d="M-40 260 C140 195 205 315 380 250 S620 160 780 213 1040 280 1240 150" stroke-width="1"/>
+    <path d="M-40 210 C140 145 205 265 380 200 S620 110 780 163 1040 230 1240 100" stroke-width="1"/>
+  </g>
+  <rect x="-300" y="0" width="210" height="300" fill="url(#glint)" transform="skewX(-24)">
+    <animate attributeName="x" values="-500;1450" dur="8s" repeatCount="indefinite"/>
   </rect>
-  <g transform="translate(82 76)" filter="url(#glow)">
-    <path d="M70 0 132 23v55c0 49-27 81-62 101C35 159 8 127 8 78V23Z" fill="#102d43" stroke="#63e5d2" stroke-width="5"/>
-    <path d="m39 83 21 21 43-49" fill="none" stroke="#8af5df" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="70" cy="0" r="5" fill="#8af5df"><animate attributeName="opacity" values=".3;1;.3" dur="2s" repeatCount="indefinite"/></circle>
+  <g transform="translate(88 82)" fill="none" stroke="#8c72ff" stroke-width="2" opacity=".9">
+    <path d="M0 40h38l20-20h36l20 20h35M20 75h35l18 18h35l22-22h30"/>
+    <circle cx="58" cy="20" r="5" fill="#9c55ff"/><circle cx="114" cy="40" r="5" fill="#3d8dff"/>
+    <circle cx="108" cy="93" r="4" fill="#b14cff"/>
   </g>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="260" y="119" fill="#7ce8da" font-size="22" font-weight="700" letter-spacing="5">DEFENSIVE CYBERSECURITY PROJECT</text>
-    <text x="256" y="184" fill="#ffffff" font-size="58" font-weight="700">PhishGuard</text>
-    <text x="260" y="224" fill="#c5d5ed" font-size="25">Email Detection Lab · Machine Learning</text>
-    <rect x="260" y="250" width="238" height="3" rx="2" fill="#62e3d3"/>
-    <text x="1130" y="268" text-anchor="end" fill="#8da6c7" font-size="14" letter-spacing="2">LEARN · ANALYZE · STAY SAFE</text>
+    <text x="270" y="104" fill="#a98cff" font-size="19" font-weight="700" letter-spacing="5">DEFENSIVE CYBERSECURITY PROJECT</text>
+    <text x="266" y="171" fill="#f4f5ff" font-size="58" font-weight="700">PhishGuard</text>
+    <text x="270" y="211" fill="#b9c9f5" font-size="24">Email Detection Lab · Machine Learning</text>
+    <rect x="270" y="237" width="230" height="3" rx="2" fill="#9b55ff"/>
+    <text x="1135" y="270" text-anchor="end" fill="#8da5df" font-size="13" letter-spacing="2">LEARN · ANALYZE · STAY SAFE</text>
   </g>
-  <circle cx="1090" cy="70" r="7" fill="#70f0d8"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" repeatCount="indefinite"/></circle>
-  <circle cx="1125" cy="105" r="4" fill="#70f0d8"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle>
+  <g fill="#8b6bff" filter="url(#softGlow)">
+    <circle cx="1085" cy="78" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1130" cy="115" r="2.5"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="1025" cy="205" r="2"><animate attributeName="opacity" values=".2;.9;.2" dur="2.7s" repeatCount="indefinite"/></circle>
+  </g>
 </svg>
