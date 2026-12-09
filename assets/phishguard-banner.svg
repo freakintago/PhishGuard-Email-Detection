@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">PhishGuard — Email Detection Lab</title>
+  <desc id="desc">Animated cybersecurity banner for the PhishGuard educational email detection project.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081426"><animate attributeName="stop-color" values="#081426;#14264b;#20183f;#081426" dur="12s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#1c1740"><animate attributeName="stop-color" values="#1c1740;#092e43;#18204b;#1c1740" dur="12s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58e0d2" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#58e0d2" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#58e0d2" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+  <g fill="none" stroke="#6ce4d4" stroke-opacity=".17">
+    <path d="M0 235 180 55h130l110 110h180L760 30h180l160 160"/>
+    <path d="M0 265 205 60h95l120 120h190L765 45h160l170 145"/>
+    <circle cx="1040" cy="70" r="145"/><circle cx="1040" cy="70" r="112"/>
+  </g>
+  <rect x="-500" y="0" width="280" height="300" fill="url(#shine)" transform="skewX(-22)">
+    <animate attributeName="x" values="-500;1450" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(82 76)" filter="url(#glow)">
+    <path d="M70 0 132 23v55c0 49-27 81-62 101C35 159 8 127 8 78V23Z" fill="#102d43" stroke="#63e5d2" stroke-width="5"/>
+    <path d="m39 83 21 21 43-49" fill="none" stroke="#8af5df" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="70" cy="0" r="5" fill="#8af5df"><animate attributeName="opacity" values=".3;1;.3" dur="2s" repeatCount="indefinite"/></circle>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="260" y="119" fill="#7ce8da" font-size="22" font-weight="700" letter-spacing="5">DEFENSIVE CYBERSECURITY PROJECT</text>
+    <text x="256" y="184" fill="#ffffff" font-size="58" font-weight="700">PhishGuard</text>
+    <text x="260" y="224" fill="#c5d5ed" font-size="25">Email Detection Lab · Machine Learning</text>
+    <rect x="260" y="250" width="238" height="3" rx="2" fill="#62e3d3"/>
+    <text x="1130" y="268" text-anchor="end" fill="#8da6c7" font-size="14" letter-spacing="2">LEARN · ANALYZE · STAY SAFE</text>
+  </g>
+  <circle cx="1090" cy="70" r="7" fill="#70f0d8"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="1125" cy="105" r="4" fill="#70f0d8"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle>
+</svg>
