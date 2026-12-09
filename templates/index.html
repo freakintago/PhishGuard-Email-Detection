@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18"><title>PhishGuard — Email Detection Lab</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head><body>
+<header class="topbar"><a class="brand" href="/"><span class="mark">P</span><span>PHISHGUARD<small>EMAIL DETECTION LAB</small></span></a><span class="status"><i></i> MODEL ONLINE</span></header>
+<main class="shell">
+<section class="hero"><p class="eyebrow">MACHINE LEARNING · EMAIL SECURITY</p><h1>Spot suspicious<br><em>messages earlier.</em></h1><p class="intro">A phishing email text classifier using Python, CountVectorizer and Multinomial Naive Bayes.</p></section>
+<section class="panel"><div class="panel-head"><div><span class="kicker">NEW ANALYSIS</span><h2>Email content</h2></div><span class="symbol">✳</span></div>
+<form method="post" action="/analyze"><label for="email_text">PASTE A SAMPLE EMAIL</label>
+<textarea id="email_text" name="email_text" maxlength="12000" placeholder="Paste sample email text here. Do not include passwords, private information, or sensitive data." required></textarea>
+<div class="form-foot"><span>Text-only analysis · No email is sent</span><span>12,000 characters max</span></div><button type="submit">Analyze email <b>→</b></button></form></section>
+{% if result %}<section class="result {{ result.class_name or 'error' }}">{% if result.error %}<p class="kicker">INPUT NEEDED</p><h2>{{ result.error }}</h2>{% else %}
+<div class="result-top"><div><p class="kicker">MODEL PREDICTION</p><h2>{{ result.label }}</h2></div><div class="confidence">{{ result.confidence }}%<small>MODEL CONFIDENCE</small></div></div><p>{{ result.message }}</p>
+{% if result.indicators %}<div class="indicators"><strong>Matched terms:</strong>{% for term in result.indicators %}<span>{{ term }}</span>{% endfor %}</div>{% endif %}{% endif %}</section>{% endif %}
+<section class="info-grid"><article class="info-card"><span class="kicker">MODEL</span><h3>Multinomial Naive Bayes</h3><p>CountVectorizer extracts word counts for classification.</p></article>
+<article class="info-card"><span class="kicker">DEMO DATA</span><h3>{{ metrics.sample_count }} examples</h3><p>Small synthetic teaching dataset, not real-world email data.</p></article>
+<article class="info-card"><span class="kicker">TEST SPLIT</span><h3>{{ metrics.accuracy }}% accuracy</h3><p>Holdout score for this small sample only.</p></article></section>
+<aside class="notice"><strong>Important:</strong> This is an educational demonstration, not a reliable security verdict. False positives and false negatives are possible. Never assume an email is safe because this tool says “Likely legitimate.” Verify unexpected requests through a trusted channel.</aside>
+<footer><span>BUILT FOR LEARNING · PHISHGUARD MINI PROJECT</span><span>DO NOT ENTER PRIVATE INFORMATION</span></footer>
+</main></body></html>
