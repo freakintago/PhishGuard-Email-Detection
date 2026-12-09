@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/phishguard-banner.svg" alt="Animated PhishGuard — Email Detection Lab banner" width="100%">
+</p>
+
 # PhishGuard — Email Detection Lab
 
 <p align="center">
